@@ -1,0 +1,25 @@
+# Create new one with proper content
+@"
+# Sensitive credentials - NEVER upload
+.env
+credentials.json
+token.json
+token.pickle
+*.key
+*.pem
+id_rsa
+id_rsa.pub
+ssh-key-*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files
+pending_events.json
+
+# Logs
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
